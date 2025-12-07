@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data files - exclude large datasets (users can download with download=True)
+data/cifar-10-batches-py/
+data/cifar-100-python/
+data/*.tar.gz
+data/*.zip
+
+# Model checkpoints (optional - uncomment if checkpoints are too large)
+# *.pth
+# *.pkl
+# *.h5
+
+# Output images (keep report_assets, but exclude individual epoch images)
+outputs/phase*/fake_epoch_*.png
+outputs/phase*/full_epoch_*.png
+outputs/phase*/*_epoch_*.png
+
+# Keep important outputs
+!outputs/report_assets/
+!outputs/phase*/net*.pth
+
+# Logs
+*.log
+results.txt
+
+# Temporary files
+*.tmp
+*.temp
+

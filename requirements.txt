@@ -1,0 +1,38 @@
+# ------- Core scientific stack -------
+
+numpy>=1.26.0
+matplotlib>=3.7.0
+Pillow>=10.0.0
+# Progress bar
+tqdm>=4.66.0
+
+# ------- PyTorch ecosystem (CPU/GPU-agnostic) -------
+# You MUST install the correct CUDA build of torch/torchvision/torchaudio manually.
+# These lines are here only so the modules are present if someone does `pip install -r requirements.txt`
+torch
+torchvision
+torchaudio
+
+# ------- Metrics & evaluation -------
+torchmetrics>=1.3.0,<2.0.0
+pytorch-fid>=0.3.0
+
+# ------- CLIP + dependencies -------
+ftfy>=6.1.0
+regex>=2023.10.3
+requests>=2.31.0
+git+https://github.com/openai/CLIP.git
+
+# ------- Jupyter / notebook (if needed) -------
+ipykernel
+jupyterlab
+
+# ------- Confusion Matrix & Visualization -------
+seaborn>=0.12.0
+scikit-learn>=1.3.0
+pandas>=2.0.0
+
+# NOTE: Install PyTorch with CUDA separately (run these commands manually):
+# pip uninstall -y torch torchvision torchaudio
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+
